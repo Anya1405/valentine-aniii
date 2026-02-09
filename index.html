@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine 💘</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background collage grid (340 images) -->
+  <div id="collageBg" aria-hidden="true"></div>
+  <div class="bgTint" aria-hidden="true"></div>
+
+  <main class="wrap">
+
+    <!-- COVER PAGE (similar vibe: centered card + cute intro) -->
+    <section class="layer active" id="cover">
+      <div class="card big center">
+        <h1 class="title">Hi Love 💖</h1>
+        <p class="subtitle">Open this… I made it for you.</p>
+
+        <button class="btn primary" id="openBtn">Open 💌</button>
+        <p class="tiny">Tip: use fullscreen for best effect ✨</p>
+      </div>
+    </section>
+
+    <!-- LAYER 1: Proposal -->
+    <section class="layer" id="proposal">
+      <div class="card big">
+        <h2 class="heading">Hey Future Husband and Businessmen,</h2>
+        <h3 class="question">Will You Be My Valentine? 💘</h3>
+
+        <div class="btnRow">
+          <button class="btn primary" id="yesBtn">Yes 💞</button>
+          <button class="btn ghost" id="noBtn" type="button">No 🙃</button>
+        </div>
+
+        <p class="noText" id="noText"></p>
+      </div>
+    </section>
+
+    <!-- LAYER 2: Why Me? -->
+    <section class="layer" id="whyMe">
+      <div class="card big">
+        <h2 class="heading centerText">Why Me? 💗</h2>
+
+        <div class="grid grid2">
+          <!-- Card 1: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>💙</h4>
+              <p>>I'm your gondya 🥹 
+                Best partner you will ever have!!
+              </p>
+            </div>
+            <img class="media" src="assets/whyme/whyme1.jpg" alt="Why me card 1 image">
+          </article>
+
+          <!-- Card 2: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>🎵</h4>
+              <p>To be there for you in every situation. I never cared how much I have to travel just to stay with you 
+                and for you, only thing that matters to me is your happiness 
+                and be there for you always 💕.</p>
+            </div>
+            <video class="media" src="assets/video/whyme2.MP4" muted playsinline loop></video>
+          </article>
+
+          <!-- Card 3: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>😜</h4>
+              <p>Make you smile in every situation. No matter whatever I have to do just to see that smile on your face 
+                I can do anything like dance for you, do some stupid things for you, 
+                and doing childish things I promise to do it for rest of my life 💖.</p>
+            </div>
+            <video class="media" src="assets/video/whyme3.MP4" muted playsinline loop></video>
+          </article>
+
+          <!-- Card 4: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>💖</h4>
+              <p>Most Importantly, ou are the only one I want to be with forever and ever,
+               no matter what happens in life, I will always be there for you 💖.</p>
+            </div>
+            <img class="media" src="assets/whyme/whyme4.JPG" alt="Why me card 4 image">
+          </article>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="whyOnly">
+            Let’s make memories ✨
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER 3: Why Only You -->
+    <section class="layer" id="whyOnly">
+      <div class="card big">
+        <h2 class="heading centerText">Why Only You!? What’s special about you? 💞</h2>
+
+        <div class="grid grid3">
+          <!-- 1: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>Card 1 title</h4>
+              <p>Your text…</p>
+            </div>
+            <img class="media" src="assets/whyonly/whyonly-1.jpg" alt="Why only you card 1 image">
+          </article>
+
+          <!-- 2: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>Card 2 title</h4>
+              <p>Your text…</p>
+            </div>
+            <video class="media" src="assets/videos/whyonly-2.mp4" muted playsinline loop></video>
+          </article>
+
+          <!-- 3: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>Card 3 title</h4>
+              <p>Your text…</p>
+            </div>
+            <video class="media" src="assets/videos/whyonly-3.mp4" muted playsinline loop></video>
+          </article>
+
+          <!-- 4: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>Card 4 title</h4>
+              <p>Your text…</p>
+            </div>
+            <img class="media" src="assets/whyonly/whyonly-4.jpg" alt="Why only you card 4 image">
+          </article>
+
+          <!-- 5: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>Card 5 title</h4>
+              <p>Your text…</p>
+            </div>
+            <img class="media" src="assets/whyonly/whyonly-5.jpg" alt="Why only you card 5 image">
+          </article>
+
+          <!-- 6: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front">
+              <h4>Card 6 title</h4>
+              <p>Your text…</p>
+            </div>
+            <video class="media" src="assets/videos/whyonly-6.mp4" muted playsinline loop></video>
+          </article>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="planDay">Ready ✅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER 4: Plan the day -->
+    <section class="layer" id="planDay">
+      <div class="card big">
+        <h2 class="heading centerText">Let’s plan our day 🥰</h2>
+
+        <div class="planList">
+          <div class="planItem">🌸 Start with: <strong>Temple</strong></div>
+          <div class="planItem">🍽️ Then: <strong>Lunch</strong></div>
+          <div class="planItem">🎮 Then: <strong>Arcade / Games</strong></div>
+          <div class="planItem">🎬 Then: <strong>Movie</strong></div>
+          <div class="planItem">🌇 End with: <strong>Sunset + us time</strong></div>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="ourStory">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER 5: Our Story (6 cards like whyOnly pattern) -->
+    <section class="layer" id="ourStory">
+      <div class="card big">
+        <h2 class="heading centerText">Our Story 📖</h2>
+
+        <div class="grid grid3">
+          <!-- 1: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front"><h4>Story 1</h4><p>Your text…</p></div>
+            <img class="media" src="assets/story/story-1.jpg" alt="Our story card 1 image">
+          </article>
+
+          <!-- 2: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front"><h4>Story 2</h4><p>Your text…</p></div>
+            <video class="media" src="assets/videos/story-2.mp4" muted playsinline loop></video>
+          </article>
+
+          <!-- 3: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front"><h4>Story 3</h4><p>Your text…</p></div>
+            <video class="media" src="assets/videos/story-3.mp4" muted playsinline loop></video>
+          </article>
+
+          <!-- 4: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front"><h4>Story 4</h4><p>Your text…</p></div>
+            <img class="media" src="assets/story/story-4.jpg" alt="Our story card 4 image">
+          </article>
+
+          <!-- 5: IMAGE -->
+          <article class="miniCard hoverCard">
+            <div class="front"><h4>Story 5</h4><p>Your text…</p></div>
+            <img class="media" src="assets/story/story-5.jpg" alt="Our story card 5 image">
+          </article>
+
+          <!-- 6: VIDEO -->
+          <article class="miniCard hoverCard">
+            <div class="front"><h4>Story 6</h4><p>Your text…</p></div>
+            <video class="media" src="assets/videos/story-6.mp4" muted playsinline loop></video>
+          </article>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="quiz1">Quiz 😄</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ 1 -->
+    <section class="layer" id="quiz1">
+      <div class="card big">
+        <h2 class="heading centerText">Quiz 1/4</h2>
+        <p class="quizQ">Question 1 goes here…</p>
+
+        <div class="quizAnswers">
+          <button class="btn ghost">Option A</button>
+          <button class="btn ghost">Option B</button>
+          <button class="btn ghost">Option C</button>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="quiz2">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ 2 -->
+    <section class="layer" id="quiz2">
+      <div class="card big">
+        <h2 class="heading centerText">Quiz 2/4</h2>
+        <p class="quizQ">Question 2 goes here…</p>
+
+        <div class="quizAnswers">
+          <button class="btn ghost">Option A</button>
+          <button class="btn ghost">Option B</button>
+          <button class="btn ghost">Option C</button>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="quiz3">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ 3 -->
+    <section class="layer" id="quiz3">
+      <div class="card big">
+        <h2 class="heading centerText">Quiz 3/4</h2>
+        <p class="quizQ">Question 3 goes here…</p>
+
+        <div class="quizAnswers">
+          <button class="btn ghost">Option A</button>
+          <button class="btn ghost">Option B</button>
+          <button class="btn ghost">Option C</button>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="quiz4">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ 4 -->
+    <section class="layer" id="quiz4">
+      <div class="card big">
+        <h2 class="heading centerText">Quiz 4/4</h2>
+        <p class="quizQ">Question 4 goes here…</p>
+
+        <div class="quizAnswers">
+          <button class="btn ghost">Option A</button>
+          <button class="btn ghost">Option B</button>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="songs">
+            I have dedicated few songs for you 🎵
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Songs layer -->
+    <section class="layer" id="songs">
+      <div class="card big">
+        <h2 class="heading centerText">I have dedicated few songs for you 🎶</h2>
+
+        <div class="grid grid2">
+          <article class="miniCard plain">
+            <h4>Spotify Playlist</h4>
+            <p class="tinyLeft">Replace the playlist embed link below.</p>
+
+            <!-- Replace REPLACE_ME with your Spotify playlist embed link -->
+            <iframe
+              style="border-radius:12px"
+              src="https://open.spotify.com/embed/playlist/REPLACE_ME"
+              width="100%"
+              height="352"
+              frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy">
+            </iframe>
+          </article>
+
+          <article class="miniCard plain">
+            <h4>Anushka’s Fav 💞</h4>
+            <p class="tinyLeft">Put your audio in assets/audio/ and update filename if needed.</p>
+            <audio controls src="assets/audio/anushka-fav.mp3"></audio>
+          </article>
+        </div>
+
+        <div class="centerArea">
+          <button class="btn primary nextBtn" data-next="final">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final -->
+    <section class="layer" id="final">
+      <div class="card big center">
+        <h1 class="title">THANKS FOR SAYING YES!!! 💘</h1>
+        <p class="subtitle">LOVE YOU A LOT ❤️</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
